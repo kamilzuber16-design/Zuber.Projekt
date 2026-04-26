@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Opinia - Krzysztof Żuber</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="index.html">O mnie</a></li>
+        <li><a href="koszykowka.html">Koszykówka</a></li>
+        <li><a href="sport.html">Sport</a></li>
+        <li><a href="podroze.html">Podróże</a></li>
+        <li><a href="motoryzacja.html">Motoryzacja</a></li>
+        <li><a href="opinia.html">Opinia</a></li>
+    </ul>
+</nav>
+
+<main class="form-wrapper">
+    <div class="contact-box">
+        <div class="form-info">
+            <h2>Napisz do mnie!</h2>
+            <p>Masz pytania dotyczące mojej osoby, chcesz sie czegoś dowiedzieć?.</p>
+        </div>
+
+        <form action="#" method="post" class="modern-form">
+            <div class="field">
+                <label>Twoje Imię</label>
+                <input type="text" name="name" placeholder="Np. Jan Kowalski" required>
+            </div>
+
+            <div class="field">
+                <label>Temat wiadomości</label>
+                <select name="subject">
+                    <option>Pytanie o technikum</option>
+                    <option>Wspólna gra w kosza</option>
+                    <option>Opinia o stronie</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Twoja wiadomość</label>
+                <textarea name="msg" rows="4" placeholder="Cześć Krzysztof..."></textarea>
+            </div>
+
+            <button type="submit" class="send-btn">Wyślij opinię</button>
+        </form>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 Krzysztof Żuber. Projekt.</p>
+</footer>
+
+</body>
+</html>
